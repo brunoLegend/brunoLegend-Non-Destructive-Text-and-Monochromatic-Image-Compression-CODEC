@@ -2,6 +2,8 @@
 
 A MATLAB/Octave-oriented coursework project exploring reversible compression for text and monochromatic images. The source includes entropy coding and transform/prediction techniques, with sample text and bitmap inputs.
 
+![Reversible compression and decoding pipeline](codec-pipeline.svg)
+
 ## Topics represented in the source
 
 - Run-length and delta encoding
